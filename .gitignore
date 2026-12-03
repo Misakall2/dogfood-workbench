@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local runtime workspaces, databases, secrets & real task data (NEVER commit)
+live-workspace/
+workspace/
+runs/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+config.toml
+.env
+.env.*
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo

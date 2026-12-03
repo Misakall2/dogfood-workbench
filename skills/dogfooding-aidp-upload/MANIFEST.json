@@ -1,0 +1,12 @@
+{
+  "package": "dogfooding-aidp-upload",
+  "version": "1.0.0",
+  "skill_file": "SKILL.md",
+  "skill_sha256": "b0c42c6e157d94cfda70f13a1a648ea0a68dfaf24e8e187583f24809da7e78a8",
+  "files": [
+    "MANIFEST.json",
+    "README.md",
+    "SKILL.md",
+    "references/manifest-schema.md"
+  ]
+}
